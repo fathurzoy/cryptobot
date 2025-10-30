@@ -1,0 +1,9 @@
+# Buat file: railway.toml
+[deploy]
+start_command = "python main_bot_fallback.py"
+
+[build]
+builder = "nixpacks"
+
+[env]
+PYTHON_VERSION = "3.9"
